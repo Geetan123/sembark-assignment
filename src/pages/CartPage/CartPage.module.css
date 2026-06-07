@@ -1,0 +1,156 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.title {
+  margin: 0;
+  font-size: 1.75rem;
+  color: #111827;
+}
+
+.empty {
+  color: #6b7280;
+  margin: 0;
+}
+
+.shopLink {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 500;
+  width: fit-content;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.thumb {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.itemInfo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.itemTitle {
+  color: #111827;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.itemTitle:hover {
+  color: #2563eb;
+}
+
+.itemMeta {
+  font-size: 0.85rem;
+  color: #6b7280;
+}
+
+.quantityControls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.quantityButton {
+  width: 32px;
+  height: 32px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background: #fff;
+  font-size: 1.1rem;
+  line-height: 1;
+  cursor: pointer;
+  color: #374151;
+}
+
+.quantityButton:hover {
+  background: #f3f4f6;
+}
+
+.quantity {
+  min-width: 1.5rem;
+  text-align: center;
+  font-weight: 600;
+}
+
+.itemTotal {
+  font-weight: 600;
+  color: #1a1a2e;
+  min-width: 4.5rem;
+  text-align: right;
+}
+
+.removeButton {
+  padding: 0.4rem 0.75rem;
+  border: 1px solid #fecaca;
+  border-radius: 6px;
+  background: #fff;
+  color: #dc2626;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.removeButton:hover {
+  background: #fef2f2;
+}
+
+.summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background: #f9fafb;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.totalValue {
+  color: #1a1a2e;
+}
+
+@media (max-width: 600px) {
+  .item {
+    flex-wrap: wrap;
+  }
+
+  .quantityControls {
+    order: 3;
+  }
+
+  .itemTotal {
+    order: 4;
+    margin-left: auto;
+  }
+
+  .removeButton {
+    order: 5;
+    width: 100%;
+  }
+}
