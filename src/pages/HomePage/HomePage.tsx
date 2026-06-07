@@ -75,7 +75,9 @@ export function HomePage() {
               <option value="all-categories">All categories</option>
               {categories.map((category) => (
                 <option key={category.id} value={category.id}>
-                  {category.name}
+                  {category.name.length > 20
+                    ? `${category.name.substring(0, 20)}...`
+                    : category.name}
                 </option>
               ))}
             </select>
